@@ -23,4 +23,3 @@ public abstract class AbstractPresenter<V extends Region> {
         return this.scene;
     }
 }
-
