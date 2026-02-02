@@ -7,14 +7,18 @@ public class Expense {
     private int id;
 
     public Expense(int id, String name, Category category, double amount) {
+        this.id = id;
         this.name = name;
         this.category = category;
         this.amount = amount;
-        this.id = id;
     }
 
     public Expense(String name, Category category, double amount) {
         this(-1, name, category, amount);
+    }
+
+    public int getId() {
+        return id;
     }
 
     public String getName() {
@@ -27,9 +31,5 @@ public class Expense {
 
     public double getAmount() {
         return amount;
-    }
-
-    public int getId() {
-        return id;
     }
 }
